@@ -410,22 +410,15 @@ The current prototype already demonstrates:
 
 ## 20. Functionality Still Needed
 
-The design is already strong, but functionality still needs more development.
+The prototype now demonstrates monthly expense cycles, one-time charges, expense split methods, away-day approval, household payment progress, tenant removal, and email-app invitations. These flows currently use in-memory frontend state.
 
-Future work includes:
+Production work still includes:
 
-- Real database integration
-- Real login/authentication
-- Separate main tenant and tenant permissions
-- Real QR code generation
-- Real email invitations
-- Away-day request form and approval workflow
-- Actual monthly reset logic
-- One-time sharing logic
-- Real pie chart for monthly payment completion
-- Tenant removal workflow
-- Transfer tenancy workflow
-- Push notifications
+- Persistent database storage for households, expenses, approvals, and payment history
+- Real login and server-enforced main-tenant permissions
+- QR code generation and direct email invitation delivery
+- Remote push notifications that work when the app is closed
+- Transfer of main tenancy
 - Android and iOS versions
 - Real payment gateway or payment reference integration
 
