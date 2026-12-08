@@ -35,7 +35,7 @@ Motion uses short opacity/translation entry effects, small stagger delays, and h
 
 ## Implementation
 
-- src/premium.css: coordinated presentation layer for both themes, dashboard, expense/payment rows, navigation, profile, forms, dialogs, and shared secondary-screen components.
+- src/styles/premium.css: coordinated presentation layer for both themes, dashboard, expense/payment rows, navigation, profile, forms, dialogs, and shared secondary-screen components.
 - src/main.tsx: loads the new stylesheet after existing styles.
 - src/App.tsx: household masthead, active-navigation semantics/class, and billing-strip styling hook only.
 - No dependencies installed, no routing replacement, no domain structures or calculation handlers changed.

@@ -69,25 +69,53 @@ Major design updates include:
 ## Folder Structure
 
 ```text
-house-share/
+HOUSESHARE-prototype/
+├── .figma/
+├── docs/
+│   ├── ACTIVITY_STATUS_AND_CONTRIBUTION_DRAFT.md
+│   ├── CONVERSATION_REQUIREMENTS_LOG.md
+│   ├── Credits.md
+│   ├── GEMINI_ACTIVITY_FORMATTING_PROMPT.md
+│   ├── PHASE_1_MODULES_3_TO_8.md
+│   ├── PROJECT_DOCUMENTATION.md
+│   └── UI_REDESIGN_REVIEW.md
+├── public/
+│   └── icons/
+│       └── house-smile.svg
+├── scripts/
+│   └── verify-phase1.cjs
 ├── src/
+│   ├── assets/
+│   │   ├── icons/
+│   │   │   └── payment-logos/
+│   ├── imports/
+│   ├── styles/
+│   │   └── premium.css
 │   ├── App.tsx
 │   ├── index.css
 │   └── main.tsx
+├── .gitattributes
+├── .gitignore
+├── .mise.toml
+├── AGENTS.md
+├── CLAUDE.md
 ├── index.html
 ├── package.json
-├── vite.config.ts
-└── README.md
+├── pnpm-lock.yaml
+├── README.md
+├── tsconfig.json
+└── vite.config.ts
 ```
 
 ## Important Files
 
 - `src/App.tsx` contains the main app screens, sample data, routing state, and household expense logic.
-- `src/index.css` contains the visual redesign, animations, layout polish, and responsive styling.
+- `src/index.css` contains the global styles and Tailwind entry point.
+- `src/styles/premium.css` contains the visual redesign, animations, layout polish, and responsive styling.
 - `package.json` contains the commands used to run the project.
 - `vite.config.ts` contains the Vite setup.
-- `PROJECT_DOCUMENTATION.md` contains the full project documentation, including problem statement, requirements, user roles, proposed features, and future work.
-- `CONVERSATION_REQUIREMENTS_LOG.md` contains the full request-by-request conversation log, expected results, and implemented prototype behavior from the start of the build through the latest fixes.
+- `docs/PROJECT_DOCUMENTATION.md` contains the full project documentation, including problem statement, requirements, user roles, proposed features, and future work.
+- `docs/CONVERSATION_REQUIREMENTS_LOG.md` contains the full request-by-request conversation log, expected results, and implemented prototype behavior from the start of the build through the latest fixes.
 
 ## How to Run the Project
 
@@ -101,10 +129,10 @@ git clone https://github.com/yourusername/house-share.git
 cd house-share
 
 # Install dependencies
-npm install
+pnpm install
 
 # Start the development server
-npm run dev
+pnpm run dev
 ```
 
 By default, the development server runs on port 5173. Open this URL in your browser:

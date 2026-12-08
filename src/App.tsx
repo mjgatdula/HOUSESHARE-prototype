@@ -40,16 +40,16 @@ import {
   Zap,
 } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
-import bdoLogo from "./assets/payment-logos/bdo.svg";
-import bpiLogo from "./assets/payment-logos/bpi.svg";
-import gcashLogo from "./assets/payment-logos/gcash.svg";
-import gotymeLogo from "./assets/payment-logos/gotyme.svg";
-import landbankLogo from "./assets/payment-logos/landbank.svg";
-import mayaLogo from "./assets/payment-logos/maya.svg";
-import metrobankLogo from "./assets/payment-logos/metrobank.svg";
-import paypalLogo from "./assets/payment-logos/paypal.svg";
-import pnbLogo from "./assets/payment-logos/pnb.svg";
-import unionbankLogo from "./assets/payment-logos/unionbank.svg";
+import bdoLogo from "./assets/icons/payment-logos/bdo.svg";
+import bpiLogo from "./assets/icons/payment-logos/bpi.svg";
+import gcashLogo from "./assets/icons/payment-logos/gcash.svg";
+import gotymeLogo from "./assets/icons/payment-logos/gotyme.svg";
+import landbankLogo from "./assets/icons/payment-logos/landbank.svg";
+import mayaLogo from "./assets/icons/payment-logos/maya.svg";
+import metrobankLogo from "./assets/icons/payment-logos/metrobank.svg";
+import paypalLogo from "./assets/icons/payment-logos/paypal.svg";
+import pnbLogo from "./assets/icons/payment-logos/pnb.svg";
+import unionbankLogo from "./assets/icons/payment-logos/unionbank.svg";
 
 // ── Payment Method Logos ───────────────────────────────────────────────────
 function BrandLogo({

@@ -1,12 +1,22 @@
 import { defineConfig, type HtmlTagDescriptor, type Plugin } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
+import { existsSync, readFileSync } from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
-import siteConfiguration from './.figma/make/site.json'
-
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
+const siteConfigurationPath = path.join(__dirname, '.figma', 'make', 'site.json')
+const hasSiteConfiguration = existsSync(siteConfigurationPath)
+const siteConfiguration: FigmaSiteConfiguration = hasSiteConfiguration
+  ? JSON.parse(readFileSync(siteConfigurationPath, 'utf8'))
+  : {}
+
+if (!hasSiteConfiguration) {
+  console.warn(
+    '[figma-site-configuration] .figma/make/site.json is missing; using default document metadata.',
+  )
+}
 
 // Vite config — https://vitejs.dev/config/
 export default defineConfig(({ mode }) => {

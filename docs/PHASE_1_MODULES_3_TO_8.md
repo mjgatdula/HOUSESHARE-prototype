@@ -162,7 +162,7 @@ App.tsx and premium.css fixes, verify-phase1.cjs, this module report, final vali
 
 ## How to Run the Regression Test
 
-Start the existing dev script on an available port. Point HOUSESHARE_URL to that server. Set HOUSESHARE_PLAYWRIGHT_PATH to an existing Playwright module path if it is not resolvable normally. Run `node verify-phase1.cjs`. The test uses headless Microsoft Edge and fresh, in-memory test accounts; it does not push data to a backend.
+Start the existing dev script on an available port. Point HOUSESHARE_URL to that server. Set HOUSESHARE_PLAYWRIGHT_PATH to an existing Playwright module path if it is not resolvable normally. Run `node scripts/verify-phase1.cjs`. The test uses headless Microsoft Edge and fresh, in-memory test accounts; it does not push data to a backend.
 
 ## Remaining Limitations
 
